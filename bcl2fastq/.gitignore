@@ -1,0 +1,8 @@
+# Archives
+*.tar.gz
+*.zip
+*.rpm
+*.deb
+
+# Binaries
+bcl2fastq

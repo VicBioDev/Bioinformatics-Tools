@@ -1,0 +1,28 @@
+# Archives
+*.tar.gz
+*.zip
+*.rpm
+*.deb
+*.tar.bz2
+*.tar.xz
+
+# Build directories
+build/
+src/
+
+# Binaries
+munge
+munged
+mungekey
+unmunge
+remunge
+
+# Installation artifacts
+**/bin/
+**/etc/
+**/include/
+**/lib/
+**/sbin/
+**/share/
+**/var/
+**/munge-*/

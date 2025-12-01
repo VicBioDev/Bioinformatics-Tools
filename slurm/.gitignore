@@ -1,0 +1,21 @@
+# Archives
+*.tar.gz
+*.zip
+*.rpm
+*.deb
+*.tar.bz2
+
+# Build directories
+build/
+src/
+
+# Binaries
+slurm
+slurmd
+slurmctld
+sbatch
+srun
+scancel
+squeue
+sinfo
+scontrol
